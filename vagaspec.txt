@@ -1,0 +1,477 @@
+================================================================================
+FINAUTOMATE - PLATAFORMA INTELIGENTE DE AUTOMAÇÃO FINANCEIRA
+Projeto de Demonstração para Vaga: Diretor de Tecnologia e Inovação
+Candidato: Rafael Rodrigues
+================================================================================
+
+1. VISÃO GERAL DO PROJETO
+================================================================================
+
+Objetivo:
+Demonstrar visão estratégica e capacidade técnica para liderar transformação
+digital no setor de serviços financeiros, combinando automação inteligente,
+governança, compliance, IA e open finance.
+
+Proposta de Valor:
+Plataforma web que automatiza processos financeiros críticos usando IA,
+oferecendo análise preditiva de riscos, aprovações inteligentes, integração
+com open finance e dashboards executivos para tomada de decisão.
+
+
+2. ALINHAMENTO COM A VAGA
+================================================================================
+
+Requisitos da Vaga                    | Como o Projeto Demonstra
+--------------------------------------|----------------------------------
+Transformação Digital Grande Escala   | Arquitetura escalável, automação
+                                      | end-to-end de processos críticos
+                                      |
+Domínio em IA e Automação            | Algoritmos de scoring de risco,
+                                      | detecção de anomalias,
+                                      | recomendações inteligentes
+                                      |
+Governança e Compliance              | Sistema de auditoria completo,
+                                      | controles de acesso (RBAC),
+                                      | logs de conformidade
+                                      |
+Segurança da Informação              | Autenticação, criptografia,
+                                      | detecção de ameaças em tempo real
+                                      |
+Open Finance                         | Integração com APIs bancárias,
+                                      | consolidação de contas,
+                                      | transações em tempo real
+                                      |
+Gestão de Projetos Complexos         | Dashboard de CAPEX, timeline de
+                                      | projetos, gestão de stakeholders
+                                      |
+Arquitetura de Sistemas              | React + TypeScript, arquitetura
+                                      | modular, componentizada, escalável
+
+
+3. FUNCIONALIDADES PRINCIPAIS
+================================================================================
+
+3.1 DASHBOARD EXECUTIVO
+- KPIs em tempo real (aprovações, compliance, transações, riscos)
+- Visão consolidada de todas as operações
+- Alertas inteligentes de anomalias e riscos críticos
+- Métricas de eficiência operacional
+- Insights de IA automatizados
+
+3.2 SISTEMA DE APROVAÇÕES INTELIGENTES
+- Workflow configurável para aprovações multinível
+- IA pré-analisa cada solicitação (aprovação/rejeição/revisão)
+- Score de risco automático (0-100)
+- Nível de confiança da IA (%)
+- Histórico completo e auditoria de decisões
+- Filtros por status (pendente, aprovado, rejeitado)
+- Detecção automática de solicitações suspeitas
+
+Exemplo de Análise IA:
+┌─────────────────────────────────────┐
+│ 🤖 Análise de IA                    │
+├─────────────────────────────────────┤
+│ Recomendação: APROVAR ✓             │
+│ Confiança: 92%                      │
+│ Score de Risco: 15 (baixo)          │
+│                                     │
+│ Motivo: Fornecedor recorrente,      │
+│ valor dentro do padrão histórico    │
+└─────────────────────────────────────┘
+
+3.3 ANÁLISE DE RISCOS COM IA
+- Mapa de calor de riscos por categoria
+- Detecção de anomalias em transações
+- Score de compliance em tempo real
+- Alertas por severidade (baixo, médio, alto, crítico)
+- Análise preditiva de riscos futuros
+- Classificação automática (fraude, compliance, segurança, operacional)
+
+Alertas Críticos:
+- Tentativas de acesso não autorizado
+- Anomalias em padrões de transação
+- Documentação de compliance pendente
+- Vulnerabilidades de segurança
+
+3.4 OPEN FINANCE
+- Integração simulada com APIs bancárias
+- Consolidação de múltiplas contas
+- Saldos em tempo real
+- Histórico de transações
+- Categorização automática
+- Detecção de transações anômalas
+- Validação automática de informações
+- Compliance com LGPD
+
+Bancos Integrados (simulação):
+- Banco Bradesco (Conta Corrente)
+- Banco Itaú (Poupança)
+- XP Investimentos (Investimentos)
+
+3.5 GOVERNANÇA E COMPLIANCE
+- Controles de acesso granulares (RBAC - Role Based Access Control)
+- Auditoria completa de todas as ações
+- Logs de acesso com IP e timestamp
+- Alertas de compliance automáticos
+- Relatórios regulatórios
+- Políticas de segurança configuráveis
+- Rastreabilidade completa
+
+Log de Auditoria (exemplo):
+┌──────────────────────────────────────────────────────────┐
+│ Data/Hora         │ Usuário  │ Ação             │ Result │
+├──────────────────────────────────────────────────────────┤
+│ 2025-12-04 15:45  │ admin    │ Aprovação APR-003│ ✓      │
+│ 2025-12-04 14:32  │ security │ Bloqueio Acesso  │ ✓      │
+│ 2025-12-04 13:20  │ user     │ Tentativa Login  │ ✗      │
+└──────────────────────────────────────────────────────────┘
+
+3.6 GESTÃO DE PROJETOS E CAPEX
+- Roadmap visual de iniciativas de transformação digital
+- Controle de orçamentos e CAPEX
+- Status de projetos (planejamento, em andamento, concluído)
+- Timeline de projetos complexos
+- Dashboards específicos para stakeholders
+- KPIs de projetos (budget vs spent, timeline, progresso)
+
+Projetos em Andamento:
+1. Modernização Core Banking - R$ 3.5M (41% concluído)
+2. Implementação Open Finance - R$ 1.2M (32% concluído)
+3. Infraestrutura Cloud Migration - R$ 2.8M (70% concluído)
+4. Plataforma de IA e Automação - R$ 1.5M (8% concluído)
+
+
+4. ARQUITETURA TÉCNICA
+================================================================================
+
+4.1 FRONTEND
+Framework: React 18+ com TypeScript
+UI Library: Tailwind CSS
+Componentes: Arquitetura modular e reutilizável
+Gráficos: Recharts
+Navegação: React Router 6
+State: React Hooks + Context API
+
+4.2 DADOS (SIMULAÇÃO)
+- JSON mockado com dados realísticos
+- LocalStorage para persistência client-side
+- Faker.js para geração de dados de teste
+
+4.3 INTELIGÊNCIA ARTIFICIAL (DEMONSTRAÇÃO)
+Algoritmos implementados:
+
+a) Score de Risco (0-100)
+   - Análise de valor da transação
+   - Histórico do solicitante
+   - Padrão de comportamento
+   - Categoria de risco
+
+b) Detecção de Anomalias
+   - Algoritmo de outlier detection
+   - Análise de padrões históricos
+   - Identificação de comportamentos atípicos
+
+c) Sistema de Recomendações
+   - Regras inteligentes baseadas em múltiplos fatores
+   - Nível de confiança calculado
+   - Sugestão: aprovar/rejeitar/revisar
+
+d) Análise Preditiva
+   - Previsão de riscos baseada em tendências
+   - Identificação de padrões recorrentes
+
+4.4 SEGURANÇA
+- Autenticação simulada com roles (admin, user, auditor)
+- RBAC - Role Based Access Control
+- Auditoria de todas as ações
+- Dados sensíveis mascarados
+- Logs de acesso com IP e timestamp
+
+
+5. STACK TECNOLÓGICA COMPLETA
+================================================================================
+
+Frontend:
+- React 18+
+- TypeScript
+- Tailwind CSS
+- React Router 6
+- Recharts (gráficos)
+- Lucide React (ícones)
+- date-fns (datas)
+
+Build Tools:
+- Vite (build tool moderno)
+- PostCSS
+- Autoprefixer
+
+Deploy:
+- Vercel / Netlify (opções)
+- GitHub Pages (alternativa)
+
+
+6. ESTRUTURA DE PÁGINAS
+================================================================================
+
+/ (Dashboard)
+├── KPIs Principais (6 cards)
+├── Aprovações Pendentes (top 5)
+├── Alertas de Risco Críticos
+└── Insights de IA
+
+/approvals (Aprovações)
+├── Filtros (todas, pendentes, aprovadas, rejeitadas)
+├── Lista de Aprovações
+│   ├── Informações da Solicitação
+│   ├── Análise de IA
+│   └── Ações (Aprovar/Rejeitar)
+└── Score de Risco Visual
+
+/risks (Análise de Riscos)
+├── Mapa de Calor de Riscos
+├── Alertas por Severidade
+├── Transações Suspeitas
+├── Análise Preditiva
+└── Relatórios de Compliance
+
+/open-finance (Open Finance)
+├── Contas Conectadas
+├── Saldos Consolidados
+├── Histórico de Transações
+├── Categorização Automática
+└── APIs Integradas
+
+/governance (Governança)
+├── Controles de Acesso (RBAC)
+├── Logs de Auditoria
+├── Políticas de Compliance
+├── Relatórios Regulatórios
+└── Usuários e Permissões
+
+/projects (Projetos e CAPEX)
+├── Roadmap de Transformação
+├── Orçamentos e Gastos
+├── Timeline de Projetos
+├── KPIs de Projetos
+└── Dashboards para Stakeholders
+
+/settings (Configurações)
+├── Perfil do Usuário
+├── Configurações de Segurança
+├── Notificações
+└── Preferências
+
+
+7. DADOS SIMULADOS (EXEMPLOS)
+================================================================================
+
+APROVAÇÕES:
+- APR-001: Pagamento Fornecedor Cloud (R$ 125.000) - Risco: 15
+- APR-002: Investimento em IA (R$ 450.000) - Risco: 35
+- APR-003: Consultoria Segurança (R$ 280.000) - Risco: 22
+- APR-006: Pagamento Suspeito (R$ 320.000) - Risco: 85 ⚠️
+
+ALERTAS DE RISCO:
+- [CRÍTICO] Tentativa de Acesso Não Autorizado - Core Banking
+- [ALTO] Anomalia em Transações Financeiras - Conta Empresarial
+- [MÉDIO] Compliance - Documentação Pendente KYC
+- [BAIXO] Atualização de Sistema Requerida
+
+TRANSAÇÕES:
+- TRX-001: AWS Cloud Services - R$ 125.000 (Normal)
+- TRX-002: Receita Serviços Digitais - R$ 450.000 (Normal)
+- TRX-003: Transferência Internacional - R$ 890.000 (ANOMALIA) ⚠️
+
+CONTAS CONECTADAS:
+- Bradesco CC: R$ 2.450.000
+- Itaú Poupança: R$ 1.850.000
+- XP Investimentos: R$ 5.200.000
+Total: R$ 9.500.000
+
+PROJETOS:
+- Modernização Core Banking: R$ 3.5M (41% executado)
+- Open Finance: R$ 1.2M (32% executado)
+- Cloud Migration: R$ 2.8M (70% executado)
+
+
+8. KPIS E MÉTRICAS
+================================================================================
+
+Operacionais:
+- Aprovações Pendentes: 12 (-15% vs semana anterior)
+- Tempo Médio de Aprovação: 4.2h (-22% vs semana anterior)
+- Transações Processadas: 1.2M (+8% vs semana anterior)
+
+Compliance e Segurança:
+- Score de Compliance: 94% (+2% vs semana anterior)
+- Alertas de Risco Ativos: 8 (-3 vs semana anterior)
+
+Projetos:
+- Projetos em Andamento: 5 (stable)
+- CAPEX Executado: R$ 3.9M de R$ 9.95M (39%)
+
+
+9. DIFERENCIAIS DO PROJETO
+================================================================================
+
+1. VISÃO ESTRATÉGICA
+   - Solução completa, não apenas prova de conceito
+   - Aborda todos os desafios mencionados na vaga
+   - Foco em resultados de negócio
+
+2. APLICAÇÃO PRÁTICA DE IA
+   - Não é apenas "buzzword" - IA realmente funciona
+   - Algoritmos implementados e funcionais
+   - Demonstração clara de valor
+
+3. GOVERNANÇA E COMPLIANCE
+   - Controles robustos desde o início
+   - Auditoria nativa da plataforma
+   - LGPD by design
+
+4. ESCALABILIDADE
+   - Arquitetura modular e componentizada
+   - Fácil adição de novas funcionalidades
+   - Código limpo e bem documentado
+
+5. UX EXECUTIVO
+   - Dashboards claros e acionáveis
+   - Informação certa, na hora certa
+   - Interface intuitiva
+
+6. DEMONSTRAÇÃO DE LIDERANÇA TÉCNICA
+   - Stack moderno e relevante
+   - Boas práticas de desenvolvimento
+   - Visão de produto
+
+
+10. COMO APRESENTAR O PROJETO
+================================================================================
+
+10.1 NO EMAIL DE CANDIDATURA
+"Além do meu currículo, desenvolvi uma plataforma de demonstração
+(FinAutomate) que ilustra minha visão para automação financeira com IA,
+governança e open finance. A aplicação está disponível em: [URL]"
+
+10.2 DURANTE ENTREVISTA
+- Demo ao vivo da plataforma
+- Explicação da arquitetura técnica
+- Discussão sobre desafios e soluções
+- Roadmap de evolução do produto
+
+10.3 MATERIAIS DE APOIO
+- README detalhado no GitHub
+- Documentação técnica
+- Apresentação executiva (slides)
+- Vídeo demo (opcional)
+
+
+11. ROADMAP DE DESENVOLVIMENTO
+================================================================================
+
+FASE 1 - MVP CORE (Concluído)
+✓ Setup projeto React + TypeScript
+✓ Estrutura de dados mockados
+✓ Dashboard principal
+✓ Sistema de aprovações
+✓ Componentes de UI base
+
+FASE 2 - FUNCIONALIDADES PRINCIPAIS (2-3 dias)
+□ Página de Análise de Riscos completa
+□ Open Finance com gráficos
+□ Governança e auditoria
+□ Projetos e CAPEX
+
+FASE 3 - IA E AUTOMAÇÃO (2-3 dias)
+□ Algoritmos de IA refinados
+□ Análise preditiva
+□ Recomendações inteligentes
+□ Detecção de anomalias avançada
+
+FASE 4 - POLIMENTO (1-2 dias)
+□ Responsividade mobile
+□ Animações e transições
+□ Testes
+□ Otimização de performance
+
+FASE 5 - DEPLOY E DOCUMENTAÇÃO (1 dia)
+□ Deploy em produção
+□ README completo
+□ Documentação técnica
+□ Apresentação executiva
+
+
+12. MENSAGENS-CHAVE PARA A VAGA
+================================================================================
+
+Este projeto demonstra:
+
+1. "Experiência em transformação digital de grande escala"
+   → Arquitetura completa de plataforma financeira moderna
+
+2. "Domínio em gestão de tecnologia e arquitetura de sistemas"
+   → Stack moderno, arquitetura escalável, código limpo
+
+3. "IA e automação de processos"
+   → Algoritmos funcionais de scoring, detecção, recomendação
+
+4. "Governança tecnológica e controles de risco"
+   → RBAC, auditoria, compliance nativo
+
+5. "Segurança da informação e compliance"
+   → Logs, autenticação, LGPD by design
+
+6. "Gestão de stakeholders executivos"
+   → Dashboards claros, KPIs acionáveis
+
+7. "Capacidade de executar projetos complexos"
+   → Projeto completo desenvolvido e funcionando
+
+
+13. NEXT STEPS
+================================================================================
+
+Para Finalizar o Projeto:
+1. Completar páginas restantes (Riscos, Open Finance, Governança, Projetos)
+2. Adicionar gráficos interativos (Recharts)
+3. Implementar responsividade mobile
+4. Deploy em Vercel/Netlify
+5. Criar README profissional
+6. Gravar vídeo demo (2-3 min)
+7. Preparar apresentação executiva (slides)
+
+Para a Candidatura:
+1. Enviar email com CV otimizado
+2. Mencionar projeto no email
+3. Incluir link para demo online
+4. Preparar para apresentar na entrevista
+
+
+14. CONTATO DO PROJETO
+================================================================================
+
+Candidato: Rafael Rodrigues
+Email: rdgs.rafael@gmail.com
+LinkedIn: linkedin.com/in/rafael-rdgs
+Telefone: (11) 99645-1647
+Localização: Americana - SP, Brasil
+
+Cargo Pretendido: Diretor(a) de Tecnologia e Inovação
+Empresa: Serviços Financeiros & Digital (via Wise Talent)
+Recrutadora: Priscila Franco (priscila.franco@wisetalent.com.br)
+
+
+================================================================================
+FIM DA ESPECIFICAÇÃO
+================================================================================
+
+Este documento serve como:
+- Guia completo do projeto FinAutomate
+- Material de referência para desenvolvimento
+- Base para apresentação executiva
+- Demonstração de capacidade de planejamento estratégico
+- Evidência de visão técnica e de negócio
+
+Desenvolvido por: Rafael Rodrigues
+Data: Dezembro 2025
+Versão: 1.0
